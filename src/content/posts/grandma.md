@@ -6,7 +6,7 @@ description: '一首短诗，道不尽的思念！'
 image: './assets/images/2026-12-31-144105-10202-4f4e.webp'
 tags: ['外婆', '情感', '文学']
 category: '随笔'
-draft: true
+draft: false
 lang: 'zh-CN'
 ---
 
