@@ -108,7 +108,7 @@ import { Icon } from "astro-icon/components";
 </style>
 
 <script>
-function copyToClipboard(text) {
+function copyToClipboard(text: string) {
     navigator.clipboard.writeText(text).then(function() {
         // 可以添加复制成功的提示
         alert('已复制到剪贴板');
@@ -116,4 +116,5 @@ function copyToClipboard(text) {
         console.error('复制失败: ', err);
     });
 }
+(window as Window & { copyToClipboard?: (text: string) => void }).copyToClipboard = copyToClipboard;
 </script>

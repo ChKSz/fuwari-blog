@@ -1,7 +1,7 @@
 /**
  * ChKSz's Version
  * 2025/08/14
-*/
+ */
 import type {
 	ExpressiveCodeConfig,
 	LicenseConfig,
@@ -38,14 +38,14 @@ export const siteConfig: SiteConfig = {
 	},
 	favicon: [
 		{
-			src: '/favicon/favicon-light-32.png', // favicon的路径，相对于/public目录
-			theme: 'light', // 'light' 或 'dark'
-			sizes: '32x32', // favicon的尺寸
+			src: "/favicon/favicon-light-32.png", // favicon的路径，相对于/public目录
+			theme: "light", // 'light' 或 'dark'
+			sizes: "32x32", // favicon的尺寸
 		},
 		{
-			src: '/favicon/favicon-dark-32.png', // favicon的路径，相对于/public目录
-			theme: 'dark', // 'light' 或 'dark'
-			sizes: '32x32', // favicon的尺寸
+			src: "/favicon/favicon-dark-32.png", // favicon的路径，相对于/public目录
+			theme: "dark", // 'light' 或 'dark'
+			sizes: "32x32", // favicon的尺寸
 		},
 	],
 };
@@ -86,10 +86,10 @@ export const profileConfig: ProfileConfig = {
 			url: "https://t.me/chksz0413",
 		},
 		{
-                        name: 'Email',
-                        icon: 'fa6-solid:envelope',
-                        url: 'mailto:i@wzg.best',
-                },
+			name: "Email",
+			icon: "fa6-solid:envelope",
+			url: "mailto:i@wzg.best",
+		},
 	],
 };
 
