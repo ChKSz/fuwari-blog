@@ -1391,14 +1391,12 @@ async function savePostToGitHub({ asDraft, force = false }) {
 		clearLocalDraft();
 		populateFormFromState();
 		setSaveStatus(
-			asDraft ? "草稿已保存到 GitHub" : "已推送到 GitHub · Vercel 自动上线中",
+			asDraft ? "草稿已保存到 GitHub" : "已推送到 GitHub · 自动构建上线中",
 			"synced",
 		);
 
 		showToast(
-			asDraft
-				? "草稿已同步保存"
-				: "发布成功！Vercel 正在自动构建，约 1 分钟上线",
+			asDraft ? "草稿已同步保存" : "发布成功！网站正在自动构建，约 1 分钟上线",
 			"success",
 			!asDraft
 				? {
@@ -1792,7 +1790,7 @@ async function init() {
 		const status = await resp.json();
 
 		if (!status.configured && Array.isArray(status.missingEnv)) {
-			els.envAlertDetail.innerHTML = `检测到 Vercel 尚未配置环境变量：${status.missingEnv.map((k) => `<code>${escapeHtml(k)}</code>`).join("、")}。配置并重新部署后即可使用密码登录。`;
+			els.envAlertDetail.innerHTML = `检测到后台尚未配置环境变量：${status.missingEnv.map((k) => `<code>${escapeHtml(k)}</code>`).join("、")}。在 Netlify 项目设置中添加并重新部署后即可使用密码登录。`;
 			els.envAlert.hidden = false;
 		} else {
 			els.envAlert.hidden = true;

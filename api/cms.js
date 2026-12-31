@@ -1323,7 +1323,7 @@ export default async function handler(req, res) {
 
 		if (!config.configured) {
 			sendJson(res, 503, {
-				error: `服务端尚未配置环境变量: ${config.missingEnv.join(", ")}。请在 Vercel 项目设置中添加后重新部署。`,
+				error: `服务端尚未配置环境变量: ${config.missingEnv.join(", ")}。请在 Netlify / Vercel 项目设置中添加后重新触发部署。`,
 				missingEnv: config.missingEnv,
 			});
 			return;
@@ -1344,7 +1344,7 @@ export default async function handler(req, res) {
 			);
 			if (!repoResp.ok) {
 				sendJson(res, 502, {
-					error: `密码正确，但 GITHUB_TOKEN 无法访问仓库 ${config.githubRepo} (HTTP ${repoResp.status})。请检查 Vercel 中的 GITHUB_TOKEN 权限。`,
+					error: `密码正确，但 GITHUB_TOKEN 无法访问仓库 ${config.githubRepo} (HTTP ${repoResp.status})。请检查环境变量中的 GITHUB_TOKEN 权限。`,
 				});
 				return;
 			}
